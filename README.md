@@ -21,6 +21,7 @@ Este programa:
 
 ## 📝 Exemplo de uso
 Entrada: 50
+
 Saída:
 2
 3
